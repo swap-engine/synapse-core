@@ -18,6 +18,7 @@ name = "synapse_core"
 path = "src/lib.rs"
 
 [dependencies]
+synapse-common = { path = "../synapse-common" }
 tokio = { version = "1", features = ["full"] }
 axum = { version = "0.6", features = ["ws"] }
 vaultrs = "0.7"

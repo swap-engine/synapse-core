@@ -1,6 +1,6 @@
 pub mod auth;
 pub mod error_enrichment;
-pub mod idempotency;
+pub use synapse_common::middleware::idempotency;
 pub mod ip_filter;
 pub mod panic_recovery;
 pub mod quota;

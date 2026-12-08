@@ -1,24 +1,17 @@
-pub mod auth;
-pub mod cache;
-pub mod config;
-pub mod db;
-pub mod error;
+pub use synapse_common::{
+    auth, cache, config, db, error, metrics, secrets, stellar, telemetry, tenant, utils,
+    validation,
+};
+
 pub mod graphql;
 pub mod handlers;
 pub mod health;
-pub mod metrics;
 pub mod middleware;
 pub mod readiness;
 pub mod schemas;
-pub mod secrets;
 pub mod security;
 pub mod services;
 pub mod startup;
-pub mod stellar;
-pub mod telemetry;
-pub mod tenant;
-pub mod utils;
-pub mod validation;
 pub mod ws;
 
 pub use config::assets::AssetCache;
